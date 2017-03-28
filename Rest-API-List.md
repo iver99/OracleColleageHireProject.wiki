@@ -1,6 +1,6 @@
 Rest API List:
 
-1. /v1/auth/login [GET] 检查用户名和密码是否正确
+1. **/v1/auth/login [GET] 检查用户名和密码是否正确**
   + Parameter  
     userName: 用户名  
     password: 密码  
